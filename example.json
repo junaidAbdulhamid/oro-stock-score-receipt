@@ -1,0 +1,7 @@
+{
+  "rows": [
+    {"day": 1, "opening": 4, "received": 10, "sold": 7, "spoiled": 2, "closing": 5, "revenue_cents": 700, "expense_cents": 400},
+    {"day": 2, "opening": 7, "received": 0, "sold": 6, "spoiled": 0, "closing": 1, "revenue_cents": 600, "expense_cents": 100}
+  ],
+  "reported_profit_cents": 900
+}
